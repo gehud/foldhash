@@ -102,7 +102,6 @@
 //!    This state must include an explicit reference to a [`SharedSeed`], and thus
 //!    this struct is 16 bytes as opposed to just 8 bytes for the previous two.
 
-#![cfg_attr(all(not(test), not(feature = "std")), no_std)]
 #![warn(missing_docs)]
 
 pub mod fast;
